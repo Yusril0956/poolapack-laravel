@@ -10,6 +10,6 @@ class kecamatan extends Model
 {
     public function kota()
     {
-        return $this->belongsTo(kota::class, 'kota_id');
+        return $this->belongsTo(kota::class);
     }
 }

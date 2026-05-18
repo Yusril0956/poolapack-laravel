@@ -10,6 +10,6 @@ class kota extends Model
 {
     public function kecamatans()
     {
-        return $this->hasMany(Kecamatan::class, 'kecamatan_id');
+        return $this->hasMany(kecamatan::class);
     }
 }
