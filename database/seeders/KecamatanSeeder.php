@@ -17,7 +17,7 @@ class KecamatanSeeder extends Seeder
     public function run(): void
     {
         $kecamatanByKota = [
-            'Bandung' => [
+            'Kota Bandung' => [
                 'Andir',
                 'Antapani',
                 'Arcamanik',
@@ -29,7 +29,7 @@ class KecamatanSeeder extends Seeder
                 'Cibeunying Kidul',
                 'Cidadap',
             ],
-            'Bandung Barat' => [
+            'Kab. Bandung Barat' => [
                 'Cililin',
                 'Cipeundeuy',
                 'Cisarua',
@@ -38,12 +38,12 @@ class KecamatanSeeder extends Seeder
                 'Campaka',
                 'Lembang',
             ],
-            'Cimahi' => [
+            'Kota Cimahi' => [
                 'Cimahi Utara',
                 'Cimahi Tengah',
                 'Cimahi Selatan',
             ],
-            'Sumedang' => [
+            'Kab. Sumedang' => [
                 'Sumedang Selatan',
                 'Sumedang Utara',
                 'Cimalaka',

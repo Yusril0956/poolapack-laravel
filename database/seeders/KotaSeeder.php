@@ -16,10 +16,10 @@ class KotaSeeder extends Seeder
     public function run(): void
     {
         $kotas = [
-            'Bandung',
-            'Bandung Barat',
-            'Cimahi',
-            'Sumedang',
+            'Kota Bandung',
+            'Kab. Bandung Barat',
+            'Kota Cimahi',
+            'Kab. Sumedang',
         ];
 
         foreach ($kotas as $name) {
